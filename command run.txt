@@ -1,0 +1,5 @@
+cd C:\Users\Admin\crossword-battle-arena -- Powershell me run karo
+dir -- Confirm karo ki tum right folder me ho by checking package.json
+npm run dev -- Ab run karo
+localhost:3000 -- local host run karo
+
